@@ -59,3 +59,11 @@ The table below offers a quick reference for how the three simple things work to
 | ***The Griot's Pot*** | How can culture, creativity, and identity become expressions of fulfillment? |
 
 *Conqueror's Complex* establishes the tools for success. *Start From Happiness* questions the purpose behind that success. *Blind Intelligence* examines the limitations of the tools when detached from self-awareness and wisdom. *3 Simple Things* proposes a spiritual and philosophical framework for deciding how those tools should ultimately be used—serving as the bridge between personal discovery and contributing to the happiness of others.
+
+---
+
+# About the Author
+
+**Christopher M. Allen** is an author, thinker, and mentor whose work explores the intersection of faith, philosophy, self-awareness, and everyday human resilience. Raised Roman Catholic with Baptist and broader Christian family roots, he attended Catholic school—where an early study of world religions broadened his appreciation for global faith traditions—and later earned his training in architecture, designing a mosque for his senior studio thesis.
+
+After stepping away from the church during his young adult years and rediscovering his faith through life's hardships and relationships, Christopher returned with a renewed commitment to community service, holiday outreach, and mentoring young people. Through his growing collection of philosophical and cultural works—including *Conqueror's Complex*, *Start From Happiness*, *Blind Intelligence*, *3 Simple Things*, *Meanwhile... Black People*, and *The Griot's Pot*—he writes candidly about what it takes to pursue peace, do the ongoing work of healing, and exercise discernment in an unpredictable world.

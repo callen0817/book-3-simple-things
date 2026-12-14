@@ -1,0 +1,102 @@
+@page {
+  size: 5.5in 8.5in;
+  margin: 0.85in 0.75in 0.85in 0.85in;
+  @bottom-center {
+    content: counter(page);
+    font-family: "EB Garamond", Georgia, serif;
+    font-size: 9.5pt;
+    color: #444;
+  }
+}
+
+@page :first {
+  @bottom-center { content: none; }
+}
+
+body {
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  font-size: 11pt;
+  line-height: 1.48;
+  color: #1a1a1a;
+  text-align: justify;
+  hyphens: auto;
+}
+
+h1 {
+  page-break-before: always;
+  font-size: 20pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 1.4in;
+  margin-bottom: 0.4in;
+  color: #111;
+}
+
+h1:first-of-type {
+  page-break-before: auto;
+  margin-top: 0.8in;
+  font-size: 24pt;
+}
+
+h2 {
+  page-break-before: always;
+  font-size: 15pt;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0.7in;
+  margin-bottom: 0.35in;
+  color: #111;
+}
+
+h3 {
+  font-size: 11.5pt;
+  font-weight: 600;
+  font-style: italic;
+  margin-top: 0.28in;
+  margin-bottom: 0.1in;
+  page-break-after: avoid;
+  text-align: left;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0.12in;
+  orphans: 2;
+  widows: 2;
+}
+
+blockquote {
+  margin: 0.22in 0.35in;
+  padding-left: 0.18in;
+  border-left: 2pt solid #b8964c;
+  font-style: italic;
+  color: #2c2c2c;
+}
+
+hr {
+  border: none;
+  border-top: 0.5pt solid #ccc;
+  margin: 0.25in auto;
+  width: 35%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+  margin: 0.2in 0;
+  text-align: left;
+}
+
+th, td {
+  border: 0.5pt solid #ccc;
+  padding: 5pt 6pt;
+  vertical-align: top;
+}
+
+th {
+  background-color: #f5f2eb;
+  font-weight: 600;
+}
